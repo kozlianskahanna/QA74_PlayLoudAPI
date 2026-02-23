@@ -9,8 +9,8 @@ import java.util.List;
 public record ErrorListDto(@JsonProperty("message") List<String> message,
                            @JsonProperty("error") String error) {
 
-    public ErrorListDto of(List<String> message,
-                           String error) {
-        return new ErrorListDto(message, error);
+    public static ErrorListDto of(List<String> message,
+                                  String error) {
+        return new ErrorListDto(message,error);
     }
 }
