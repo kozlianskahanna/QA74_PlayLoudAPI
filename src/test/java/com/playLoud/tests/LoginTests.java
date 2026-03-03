@@ -25,6 +25,5 @@ public class LoginTests extends TestBase {
                 .extract().response().as(LoginResponseDto.class);
 
         System.out.println(loginDto.accessToken());
-        //eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjc5LCJpYXQiOjE3NzE4NTI1MzUsImV4cCI6MTc3MTg1MzczNX0.qXiIUjc4f64LXASuoCvpGtGYDk0qJ47LhnAhfyWP8fI
     }
 }

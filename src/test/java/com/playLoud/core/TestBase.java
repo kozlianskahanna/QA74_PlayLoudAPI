@@ -19,4 +19,5 @@ public class TestBase {
     public static final String USERS_PATH = PropertiesLoader.loadProperty("users.path");
     public static final String LOGIN_PATH = PropertiesLoader.loadProperty("login.path");
     public static final String PRODUCTS_PATH = PropertiesLoader.loadProperty("products.path");
+    public static final String CATEGORY_PATH = PropertiesLoader.loadProperty("category.path");
 }
